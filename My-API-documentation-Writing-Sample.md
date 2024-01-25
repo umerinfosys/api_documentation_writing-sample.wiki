@@ -48,6 +48,6 @@ Code `200: OK`
 }
 
 #### Parameters
-
+-P`arrameter1`,  this is when you should use it;Type (Integer,String);optional
 
 
