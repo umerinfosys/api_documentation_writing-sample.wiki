@@ -15,3 +15,39 @@ Authentication Bearer --- sk_test_51OcMG7ADXR4ODR91GnNlLwUGH6lsiFPclWUwoqnMgXd5N
 What requets you can send what response you can expect
 
 #####  What you can do with this particular API
+Check the balance on the Credit Card
+
+--You can only perform a `GET` operation on this EndPoint
+--the EndPoint is 
+`{{BaseURL}} `GET`  /v1/balance`
+
+###  Responses
+Response will return Standard code
+Code `200: OK`
+{
+    "object": "balance",
+    "available": [
+        {
+            "amount": 0,
+            "currency": "usd",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ],
+    "livemode": false,
+    "pending": [
+        {
+            "amount": 0,
+            "currency": "usd",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ]
+}
+
+#### Parameters
+
+
+
